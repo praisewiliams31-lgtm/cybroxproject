@@ -1,0 +1,54 @@
+/* .logo{
+    height: 200px;
+    width: 200px;
+   
+}
+
+.img img{
+    height: 150px;
+    padding: 10px 20px;
+    margin-right: 10px;
+} */
+
+section{
+    border: 3px solid transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    border-radius: 60px;
+    
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    margin-right: 30px;
+    
+}
+
+ul li{
+    padding: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: white;
+    
+}
+
+ul:hover{
+    cursor: pointer;
+}
+
+.register{
+    padding: 10px 20px;
+    margin: 10px 20px;
+    font-size: 15px;
+}
+
+.btn{
+    
+}
+
+
+
+
